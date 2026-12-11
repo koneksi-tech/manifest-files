@@ -4,7 +4,7 @@ kind: Service
 metadata:
   name: base-svc
 spec:
-  type: LoadBalancer
+  type: ClusterIP  # was LoadBalancer; ingress serves the traffic (cost cut 11 Dec 2026)
   selector:
     app: koneksi-backend
   ports:
